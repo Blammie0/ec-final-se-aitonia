@@ -6,13 +6,11 @@ import SectionHead from '../components/SectionHead.jsx'
 import Terminal from '../components/Terminal.jsx'
 import Accordion from '../components/Accordion.jsx'
 import PartnersGrid from '../components/PartnersGrid.jsx'
-import FishAccent from '../components/FishAccent.jsx'
 import TechIcon from '../components/TechIcon.jsx'
 import { useLang } from '../i18n/index.jsx'
 import { usePageTitle } from '../usePageTitle.js'
 import { faq } from '../data/faq.js'
 import { roles } from '../data/technologies.js'
-import { partners } from '../data/partners.js'
 import { contact } from '../data/contact.js'
 import './Home.css'
 
@@ -22,22 +20,13 @@ export default function Home() {
   const { t, l } = useLang()
   usePageTitle('')
 
-  const stats = [
-    [l({ ru: '2 г. 10 мес.', en: '2 y 10 m' }), t('home.stats.duration')],
-    ['70%', t('home.stats.practice')],
-    [roles.length, t('home.stats.roles')],
-    [partners.length, t('home.stats.partners')],
-  ]
-
   return (
     <>
       <section className="hero">
         <div className="container hero__grid">
           <div>
             <div className="eyebrow">{t('home.eyebrow')}</div>
-            <h1>
-              <span className="grad-text">{t('home.title')}</span>
-            </h1>
+            <h1>{t('home.title')}</h1>
             <p className="lead">{t('home.sub')}</p>
             <div className="hero__actions">
               <Button to="/contacts#apply" variant="cta">
@@ -45,26 +34,26 @@ export default function Home() {
               </Button>
               <Button to="/curriculum" variant="ghost">{t('home.plan')}</Button>
             </div>
-            <p className="hero__deadline">
-              <span className="chip chip--mint">● {t('home.deadline', { date: l(contact.deadline) })}</span>
-            </p>
           </div>
-          <div className="hero__visual">
-            <FishAccent size="lg" shape="bubble" className="hero__fish" />
-            <span className="hero__orb hero__orb--1" />
-            <span className="hero__orb hero__orb--2" />
-          </div>
-        </div>
-      </section>
 
-      <section className="section--tight">
-        <div className="container grid grid--4">
-          {stats.map(([big, label]) => (
-            <div className="stat glass" key={label}>
-              <b className="grad-text">{big}</b>
-              <span>{label}</span>
+          {/* «профиль» направления в духе анкет нулевых */}
+          <aside className="profile glass" aria-label={t('about.factsTitle')}>
+            <div className="profile__head">
+              <span className="profile__frame" aria-hidden="true">
+                <svg viewBox="0 0 64 40" fill="none">
+                  <g fill="currentColor"><rect x="0" y="9" width="24" height="6" /><rect x="0" y="25" width="24" height="6" /></g>
+                  <path d="M62 6H38v28h24" stroke="currentColor" strokeWidth="6" />
+                </svg>
+              </span>
+              <ul className="profile__info">
+                {[0, 1, 2, 3].map((i) => (
+                  <li key={i}><span>{t(`about.facts.${i}.0`)}:</span> {t(`about.facts.${i}.1`)}</li>
+                ))}
+              </ul>
             </div>
-          ))}
+            <p className="profile__online"><span className="chip chip--mint">● {t('home.deadline', { date: l(contact.deadline) })}</span></p>
+            <Link to="/contacts#apply" className="more-link">{t('home.apply')} <ArrowRight size={14} /></Link>
+          </aside>
         </div>
       </section>
 
@@ -73,7 +62,7 @@ export default function Home() {
           <SectionHead eyebrow={t('home.whyEyebrow')} title={t('home.whyTitle')} />
           <div className="grid grid--4">
             {whyIcons.map((Icon, i) => (
-              <Card key={i} icon={<Icon size={22} />} title={t(`home.why.${i}.0`)}>
+              <Card key={i} icon={<Icon size={20} />} title={t(`home.why.${i}.0`)}>
                 <p>{t(`home.why.${i}.1`)}</p>
               </Card>
             ))}
@@ -85,7 +74,7 @@ export default function Home() {
         <div className="container split">
           <div>
             <SectionHead eyebrow={t('home.termEyebrow')} title={t('home.termTitle')} lead={t('home.termText')} />
-            <Button to="/technologies" variant="ghost">{t('nav.technologies')} <ArrowRight size={18} /></Button>
+            <Button to="/technologies" variant="ghost">{t('nav.technologies')} <ArrowRight size={16} /></Button>
           </div>
           <Terminal />
         </div>
@@ -96,12 +85,12 @@ export default function Home() {
           <SectionHead eyebrow={t('home.careerEyebrow')} title={t('home.careerTitle')} lead={t('home.careerText')} />
           <div className="grid grid--3 roles">
             {roles.slice(0, 3).map((r) => (
-              <Card key={r.id} title={r.name} icon={<TechIcon name={r.icon} />}>
+              <Card key={r.id} title={r.name} icon={<TechIcon name={r.icon} size={20} />}>
                 <p>{l(r.text)}</p>
               </Card>
             ))}
           </div>
-          <p style={{ marginTop: 24 }}>
+          <p style={{ marginTop: 22 }}>
             <Link to="/career" className="more-link">{t('home.careerLink')} <ArrowRight size={16} /></Link>
           </p>
         </div>
@@ -116,7 +105,7 @@ export default function Home() {
 
       <section className="section">
         <div className="container">
-          <SectionHead eyebrow={t('home.faqEyebrow')} title={t('home.faqTitle')} align="center" />
+          <SectionHead eyebrow={t('home.faqEyebrow')} title={t('home.faqTitle')} />
           <Accordion items={faq} />
         </div>
       </section>
@@ -124,16 +113,13 @@ export default function Home() {
       <section className="section">
         <div className="container">
           <div className="cta-band glass">
-            <div>
-              <h2>{t('home.ctaTitle')}</h2>
-              <p className="lead">{t('home.ctaText')}</p>
-              <div className="hero__actions">
-                <Button to="/contacts#apply" variant="cta">{t('home.apply')}</Button>
-                <Button href={contact.phoneHref} variant="ghost"><Phone size={18} /> {contact.phone}</Button>
-                <Button href={contact.whatsappHref} variant="ghost"><MessageCircle size={18} /> WhatsApp</Button>
-              </div>
+            <h2>{t('home.ctaTitle')}</h2>
+            <p className="lead">{t('home.ctaText')}</p>
+            <div className="hero__actions">
+              <Button to="/contacts#apply" variant="cta">{t('home.apply')}</Button>
+              <Button href={contact.phoneHref} variant="ghost"><Phone size={16} /> {contact.phone}</Button>
+              <Button href={contact.whatsappHref} variant="ghost"><MessageCircle size={16} /> WhatsApp</Button>
             </div>
-            <FishAccent size="md" shape="bubble" focus="20% 80%" />
           </div>
         </div>
       </section>

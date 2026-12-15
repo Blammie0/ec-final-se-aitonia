@@ -1,32 +1,31 @@
-.terminal { overflow: hidden; border-radius: 22px; background: color-mix(in srgb, #06102b 88%, transparent); border-color: color-mix(in srgb, var(--aqua) 40%, var(--border)); }
-[data-theme='light'] .terminal { background: rgba(11, 27, 63, 0.9); }
+/* терминал: чёрный экран, вдавленный в корпус */
+.terminal { overflow: hidden; border-radius: 18px; background: #000; box-shadow: var(--well-shadow), 0 0 0 1px var(--edge); }
 .terminal__bar {
   display: flex;
   align-items: center;
   gap: 7px;
-  padding: 10px 16px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.03));
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 9px 14px;
+  background: #24262a;
   font-family: var(--font-mono);
-  font-size: 12px;
-  color: #9db2e0;
+  font-size: 11px;
+  color: #aab3b9;
 }
-.terminal__bar i { width: 11px; height: 11px; border-radius: 50%; background: #5fe0ff; }
-.terminal__bar i:nth-child(2) { background: #4df0a8; }
-.terminal__bar i:nth-child(3) { background: #ffa03a; }
+.terminal__bar i { width: 11px; height: 11px; border-radius: 50%; background: #2bd6f5; box-shadow: inset 0 1px 1px rgba(255,255,255,0.6); }
+.terminal__bar i:nth-child(2) { background: #3fe08a; }
+.terminal__bar i:nth-child(3) { background: #8a9299; }
 .terminal__bar span { margin-left: 8px; }
 .terminal__body {
   margin: 0;
-  padding: 18px 20px 22px;
-  min-height: 196px;
+  padding: 16px 18px 20px;
+  min-height: 190px;
   font-family: var(--font-mono);
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.7;
-  color: #e6eeff;
+  color: #f4f6f7;
   white-space: pre-wrap;
   word-break: break-word;
 }
-.terminal .cmd { color: #8fb8ff; }
-.terminal .out { color: #4df0a8; }
-.caret { display: inline-block; width: 8px; height: 1.05em; margin-left: 2px; vertical-align: text-bottom; background: #5fe0ff; animation: blink 1s steps(2) infinite; }
+.terminal .cmd { color: #5fe3ff; }
+.terminal .out { color: #3fe08a; }
+.caret { display: inline-block; width: 8px; height: 1.05em; margin-left: 2px; vertical-align: text-bottom; background: #5fe3ff; animation: blink 1s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }

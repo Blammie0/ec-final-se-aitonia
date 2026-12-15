@@ -1,22 +1,19 @@
 import { useState } from 'react'
 import './FishAccent.css'
 
-// Реальное фото золотой рыбки — единственный тёплый (оранжевый) акцент на сайте.
+// Пасхалка: крошечная реальная золотая рыбка в углу экрана.
 // Фото: Aman Mahapatra / Unsplash (Unsplash License). Файл: public/brand/goldfish.jpg.
-// Кадр оформлен как «иллюминатор» со стеклянной рамкой в духе Y2K.
-// Если файла нет, компонент ничего не рисует, и вёрстка не ломается.
-export default function FishAccent({ className = '', size = 'md', shape = 'bubble', focus = '68% 28%' }) {
+// Если файла нет, компонент ничего не рисует.
+export default function FishAccent() {
   const [failed, setFailed] = useState(false)
+  const [bloop, setBloop] = useState(false) // useState: пузырёк-реплика по клику
   if (failed) return null
   return (
-    <span className={`fish fish--${size} fish--${shape} ${className}`} aria-hidden="true">
-      <img
-        src={`${import.meta.env.BASE_URL}brand/goldfish.jpg`}
-        alt=""
-        loading="lazy"
-        style={{ objectPosition: focus }}
-        onError={() => setFailed(true)}
-      />
-    </span>
+    <div className="egg">
+      {bloop && <span className="egg__bubble" role="status">bloop!</span>}
+      <button type="button" className="egg__btn" aria-label="bloop" onClick={() => setBloop((b) => !b)}>
+        <img src={`${import.meta.env.BASE_URL}brand/goldfish.jpg`} alt="" loading="lazy" onError={() => setFailed(true)} />
+      </button>
+    </div>
   )
 }

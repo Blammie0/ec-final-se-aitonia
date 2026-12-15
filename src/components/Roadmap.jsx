@@ -1,4 +1,4 @@
-import { useState } from 'react'
+﻿import { useState } from 'react'
 import { courses } from '../data/curriculum.js'
 import { useLang } from '../i18n/index.jsx'
 import './Roadmap.css'
@@ -37,7 +37,7 @@ export default function Roadmap() {
             <li key={s.id} className={s.placeholder ? 'is-placeholder' : ''}>
               <b>{l(s.name)}</b>
               <span>{l(s.text)}</span>
-              {s.placeholder && <em className="chip chip--gold">{t('curriculum.placeholder')}</em>}
+              {s.placeholder && <em className="chip chip--note">{t('curriculum.placeholder')}</em>}
             </li>
           ))}
         </ul>
@@ -45,3 +45,4 @@ export default function Roadmap() {
     </div>
   )
 }
+

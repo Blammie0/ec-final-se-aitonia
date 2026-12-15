@@ -1,4 +1,4 @@
-import TechIcon from './TechIcon.jsx'
+﻿import TechIcon from './TechIcon.jsx'
 import { useLang } from '../i18n/index.jsx'
 
 // Карточка проекта. Без картинки рисуем градиентную обложку с иконкой.
@@ -8,7 +8,7 @@ export default function ProjectCard({ project }) {
     <article className="project glass">
       <div className="project__cover" data-cat={project.category}>
         {project.image ? <img src={project.image} alt={l(project.title)} loading="lazy" /> : <TechIcon name={project.icon} size={44} />}
-        {project.sample && <span className="chip chip--gold project__sample">{t('projects.sample')}</span>}
+        {project.sample && <span className="chip chip--note project__sample">{t('projects.sample')}</span>}
       </div>
       <div className="project__body">
         <span className="chip chip--aqua">{t(`projects.cats.${project.category}`)}</span>
@@ -23,3 +23,4 @@ export default function ProjectCard({ project }) {
     </article>
   )
 }
+

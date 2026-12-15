@@ -8,6 +8,7 @@ import LangToggle from './LangToggle.jsx'
 import { useLang } from '../i18n/index.jsx'
 
 const links = [
+  ['/', 'nav.home'],
   ['/about', 'nav.about'],
   ['/curriculum', 'nav.curriculum'],
   ['/technologies', 'nav.technologies'],
@@ -18,22 +19,16 @@ const links = [
   ['/contacts', 'nav.contacts'],
 ]
 
+// Шапка: баннер с логотипом и контролами, под ним ряд кнопок-пилюль (как на референсе)
 export default function Header() {
   const { t } = useLang()
   const [open, setOpen] = useState(false) // useState: мобильное меню
-  const close = () => setOpen(false) // закрываем бургер при выборе пункта
+  const close = () => setOpen(false)
 
   return (
     <header className="header">
-      <div className="header__bar glass">
+      <div className="header__bar">
         <Logo />
-        <nav className={`nav${open ? ' open' : ''}`} id="main-nav" aria-label="main">
-          {links.map(([to, key]) => (
-            <NavLink key={to} to={to} onClick={close} className={({ isActive }) => (isActive ? 'active' : undefined)}>
-              {t(key)}
-            </NavLink>
-          ))}
-        </nav>
         <div className="header__tools">
           <LangToggle />
           <ThemeToggle />
@@ -50,7 +45,14 @@ export default function Header() {
           </button>
         </div>
       </div>
+      <nav className={`nav${open ? ' open' : ''}`} id="main-nav" aria-label="main">
+        {links.map(([to, key]) => (
+          <NavLink key={to} to={to} end={to === '/'} onClick={close} className={({ isActive }) => (isActive ? 'active' : undefined)}>
+            {t(key)}
+          </NavLink>
+        ))}
+      </nav>
+      <div className="hatch" aria-hidden="true" style={{ marginTop: 0 }} />
     </header>
   )
 }
-

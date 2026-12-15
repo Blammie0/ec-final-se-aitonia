@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import Header from './Header.jsx'
 import Footer from './Footer.jsx'
+import FishAccent from './FishAccent.jsx'
 import { useLang } from '../i18n/index.jsx'
 
 export default function Layout() {
@@ -23,11 +24,15 @@ export default function Layout() {
   return (
     <>
       <a className="skip-link" href="#content">{t('nav.skip')}</a>
-      <Header />
-      <main id="content">
-        <Outlet />
-      </main>
-      <Footer />
+      {/* весь сайт — один цельный корпус */}
+      <div className="site">
+        <Header />
+        <main id="content">
+          <Outlet />
+        </main>
+        <Footer />
+      </div>
+      <FishAccent />
     </>
   )
 }
