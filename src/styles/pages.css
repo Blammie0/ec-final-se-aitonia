@@ -1,0 +1,85 @@
+/* Общие стили внутренних страниц */
+.section-head { margin-bottom: 28px; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.stat { padding: 22px; text-align: center; }
+.stat b { display: block; font-family: var(--font-head); font-size: 2.1rem; line-height: 1.1; }
+.stat span { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-2); }
+.cta-band { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 40px; }
+.cta-band h2 { margin-bottom: 8px; }
+
+.checklist { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 12px; }
+.checklist li { display: flex; gap: 12px; align-items: flex-start; }
+.checklist svg { flex-shrink: 0; margin-top: 3px; color: var(--mint); }
+
+/* фильтр-капсулы */
+.filter { display: flex; flex-wrap: wrap; gap: 10px; }
+.filter__btn {
+  padding: 9px 20px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: var(--btn-ghost);
+  color: var(--btn-ghost-ink);
+  box-shadow: var(--inner-light);
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: transform 0.18s;
+}
+.filter__btn:hover { transform: translateY(-2px); }
+.filter__btn.is-active { background: var(--btn-primary); color: #fff; border-color: rgba(255, 255, 255, 0.6); box-shadow: 0 6px 16px rgba(47, 107, 216, 0.35); }
+[data-theme='dark'] .filter__btn.is-active { color: #04122e; }
+
+/* таблица учебного плана */
+.table-wrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: 18px 22px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+.table thead th { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-2); }
+.table tbody tr:last-child th, .table tbody tr:last-child td { border-bottom: 0; }
+.table tbody th { font-family: var(--font-head); width: 32%; }
+.table td .chip { margin: 0 6px 8px 0; }
+
+/* преподаватели */
+.teacher { padding: 26px; display: grid; justify-items: start; gap: 10px; }
+.teacher h3 { margin: 6px 0 0; }
+.teacher p { color: var(--text-2); margin: 0; }
+.teacher__photo {
+  display: grid;
+  place-items: center;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  overflow: hidden;
+  color: var(--text-2);
+  background: radial-gradient(circle at 30% 25%, #fff, color-mix(in srgb, var(--aqua) 40%, transparent) 70%);
+  border: 3px solid rgba(255, 255, 255, 0.8);
+  box-shadow: var(--shadow), 0 0 0 5px color-mix(in srgb, var(--aqua) 25%, transparent);
+}
+[data-theme='dark'] .teacher__photo { background: radial-gradient(circle at 30% 25%, #2a4a9a, #0f1b3d 75%); border-color: rgba(143, 184, 255, 0.5); }
+.teacher__photo img { width: 100%; height: 100%; object-fit: cover; }
+
+/* шаги карьеры */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: s; }
+.steps__item { display: flex; gap: 18px; padding: 24px; align-items: flex-start; }
+.steps__item h3 { margin: 0 0 6px; font-size: 1.15rem; }
+.steps__item p { margin: 0; color: var(--text-2); }
+.steps__n {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-family: var(--font-head);
+  font-weight: 800;
+  color: #fff;
+  background: var(--btn-primary);
+  box-shadow: 0 6px 16px rgba(47, 107, 216, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+[data-theme='dark'] .steps__n { color: #04122e; }
+
+@media (max-width: 900px) {
+  .split { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; }
+  .cta-band { flex-direction: column; align-items: flex-start; padding: 28px 22px; }
+}
