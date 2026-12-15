@@ -1,0 +1,18 @@
+.partners { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.partners__tile {
+  display: grid;
+  place-items: center;
+  min-height: 92px;
+  padding: 14px;
+  border-radius: 18px;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 1.1rem;
+  letter-spacing: 0.03em;
+  text-align: center;
+  transition: transform 0.18s;
+}
+.partners__tile:hover { transform: translateY(-3px); }
+.partners__tile img { max-height: 44px; width: auto; }
+@media (max-width: 900px) { .partners { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 560px) { .partners { grid-template-columns: repeat(2, 1fr); } }

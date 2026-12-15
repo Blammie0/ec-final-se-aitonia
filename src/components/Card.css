@@ -1,0 +1,17 @@
+.card { padding: 26px; position: relative; transition: transform 0.2s, box-shadow 0.2s; }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg), var(--inner-light); }
+.card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+.card p { color: var(--text-2); margin: 0; }
+.card p + p { margin-top: 0.8em; }
+.card__icon {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 14px;
+  border-radius: 16px;
+  color: #fff;
+  background: var(--btn-primary);
+  box-shadow: 0 6px 16px rgba(47, 107, 216, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+[data-theme='dark'] .card__icon { color: #04122e; }
