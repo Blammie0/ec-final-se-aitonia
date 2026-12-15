@@ -1,4 +1,4 @@
-@import './tokens.css';
+﻿@import './tokens.css';
 
 *,
 *::before,
@@ -188,7 +188,7 @@ ul { padding-left: 1.2em; }
 .grid--3 { grid-template-columns: repeat(3, 1fr); }
 .grid--4 { grid-template-columns: repeat(4, 1fr); }
 
-.page-head { padding: 56px 0 24px; }
+.page-head { padding-top: 56px; padding-bottom: 24px; }
 .page-head p { margin-bottom: 0; }
 
 .crumbs { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-2); margin-bottom: 16px; }
@@ -221,14 +221,15 @@ ul { padding-left: 1.2em; }
 
 .nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
 .nav a {
-  padding: 8px 14px;
+  padding: 8px 10px;
   border-radius: var(--radius-pill);
   text-decoration: none;
   font-family: var(--font-head);
   font-weight: 600;
-  font-size: 0.93rem;
+  font-size: 0.88rem;
   color: var(--text);
   border: 1px solid transparent;
+  white-space: nowrap;
   transition: background 0.18s, border-color 0.18s;
 }
 .nav a:hover { background: var(--surface-2); border-color: var(--border); }
@@ -276,7 +277,7 @@ ul { padding-left: 1.2em; }
   .footer__grid { grid-template-columns: 1fr 1fr; }
 }
 
-@media (max-width: 1140px) {
+@media (max-width: 1260px) {
   .burger { display: inline-grid; }
   .nav {
     position: absolute;
@@ -309,4 +310,25 @@ ul { padding-left: 1.2em; }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+
+
+/* на средних ноутбуках кнопка «Поступить» уходит из шапки, чтобы меню влезало (она есть на каждой странице) */
+@media (min-width: 1261px) and (max-width: 1480px) {
+  .header__cta { display: none; }
+}
+
+@media (max-width: 700px) {
+  .header__cta { display: none; }
+  .header__bar { padding: 8px 10px 8px 14px; }
+}
+
+@media (max-width: 480px) {
+  .logo { gap: 8px; }
+  .logo__mark { width: 34px; height: 22px; }
+  .logo__text b { font-size: 0.78rem; }
+  .header__bar { gap: 8px; }
+  .header__tools { gap: 6px; }
+  .icon-btn { width: 36px; height: 36px; }
 }

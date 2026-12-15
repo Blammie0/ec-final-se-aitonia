@@ -1,4 +1,4 @@
-import { useState } from 'react'
+﻿import { useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 import Logo from './Logo.jsx'
@@ -37,7 +37,7 @@ export default function Header() {
         <div className="header__tools">
           <LangToggle />
           <ThemeToggle />
-          <Button to="/contacts#apply" variant="cta" size="sm">{t('nav.apply')}</Button>
+          <Button to="/contacts#apply" variant="cta" size="sm" className="header__cta">{t('nav.apply')}</Button>
           <button
             type="button"
             className="icon-btn burger"
@@ -53,3 +53,4 @@ export default function Header() {
     </header>
   )
 }
+
