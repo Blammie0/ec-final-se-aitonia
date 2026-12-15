@@ -1,11 +1,11 @@
-import { createContext, useContext, useEffect, useState } from 'react'
+﻿import { createContext, useContext, useEffect, useState } from 'react'
 
 const ThemeContext = createContext({ theme: 'light', toggle: () => {} })
 
 function initialTheme() {
   const saved = localStorage.getItem('ec-theme')
   if (saved === 'light' || saved === 'dark') return saved
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  return 'dark' // по умолчанию тёмная (чёрная) тема
 }
 
 export function ThemeProvider({ children }) {
@@ -22,3 +22,4 @@ export function ThemeProvider({ children }) {
 }
 
 export const useTheme = () => useContext(ThemeContext)
+
