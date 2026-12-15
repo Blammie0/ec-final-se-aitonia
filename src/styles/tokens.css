@@ -1,0 +1,82 @@
+/* Дизайн-токены Engineering College — см. docs/BRANDBOOK.md */
+:root {
+  --font-head: 'Exo 2', 'Manrope', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  --radius-pill: 999px;
+  --radius-card: 22px;
+  --radius-sm: 12px;
+  --container: 1200px;
+
+  /* светлая тема */
+  --bg: #eaf3ff;
+  --bg-sky-top: #cfe6ff;
+  --bg-sky-bottom: #f7fbff;
+  --surface: rgba(255, 255, 255, 0.64);
+  --surface-solid: #ffffff;
+  --surface-2: rgba(255, 255, 255, 0.4);
+  --text: #0b1b3f;
+  --text-2: #4a5f8c;
+  --primary: #2f6bd8;
+  --primary-ink: #ffffff;
+  --aqua: #4fc3e8;
+  --mint: #3fcb8e;
+  --gold: #ff8a1f;
+  --border: #b7ccf0;
+  --link: #1f55b8;
+  --shadow: 0 10px 30px rgba(47, 107, 216, 0.16), 0 2px 6px rgba(47, 107, 216, 0.1);
+  --shadow-lg: 0 24px 60px rgba(47, 107, 216, 0.22);
+  --inner-light: inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 0 rgba(120, 160, 220, 0.25);
+  --glow-aqua: rgba(79, 195, 232, 0.55);
+  --blob-1: rgba(79, 195, 232, 0.45);
+  --blob-2: rgba(63, 203, 142, 0.28);
+  --blob-3: rgba(47, 107, 216, 0.3);
+  --grid-line: rgba(47, 107, 216, 0.07);
+
+  --btn-primary: linear-gradient(180deg, #7eaef7 0%, #2f6bd8 52%, #1f55b8 100%);
+  --btn-gold: linear-gradient(180deg, #ffc47a 0%, #ff8a1f 55%, #e06a00 100%);
+  --btn-ghost: linear-gradient(180deg, #ffffff 0%, #dbe9ff 100%);
+  --btn-ghost-ink: #0b1b3f;
+  --gloss: linear-gradient(180deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.08));
+  --success-bg: rgba(63, 203, 142, 0.18);
+  --error: #c62f4a;
+  --error-bg: rgba(198, 47, 74, 0.1);
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #070d1f;
+  --bg-sky-top: #0b1636;
+  --bg-sky-bottom: #070d1f;
+  --surface: rgba(20, 34, 72, 0.58);
+  --surface-solid: #0f1b3d;
+  --surface-2: rgba(30, 50, 100, 0.35);
+  --text: #e6eeff;
+  --text-2: #9db2e0;
+  --primary: #6ea2ff;
+  --primary-ink: #04122e;
+  --aqua: #5fe0ff;
+  --mint: #4df0a8;
+  --gold: #ffa03a;
+  --border: #2a3e78;
+  --link: #8fb8ff;
+  --shadow: 0 10px 34px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(95, 224, 255, 0.05);
+  --shadow-lg: 0 28px 70px rgba(0, 0, 0, 0.55), 0 0 40px rgba(95, 224, 255, 0.08);
+  --inner-light: inset 0 1px 0 rgba(255, 255, 255, 0.2), inset 0 -1px 0 rgba(0, 0, 0, 0.35);
+  --glow-aqua: rgba(95, 224, 255, 0.5);
+  --blob-1: rgba(95, 224, 255, 0.2);
+  --blob-2: rgba(77, 240, 168, 0.13);
+  --blob-3: rgba(110, 162, 255, 0.25);
+  --grid-line: rgba(143, 184, 255, 0.07);
+
+  --btn-primary: linear-gradient(180deg, #9cc2ff 0%, #4f86f0 50%, #2d5fcf 100%);
+  --btn-gold: linear-gradient(180deg, #ffd08f 0%, #ffa03a 55%, #ec7a0a 100%);
+  --btn-ghost: linear-gradient(180deg, rgba(110, 162, 255, 0.3) 0%, rgba(30, 50, 110, 0.55) 100%);
+  --btn-ghost-ink: #e6eeff;
+  --gloss: linear-gradient(180deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.03));
+  --success-bg: rgba(77, 240, 168, 0.14);
+  --error: #ff8aa0;
+  --error-bg: rgba(255, 138, 160, 0.12);
+  color-scheme: dark;
+}
