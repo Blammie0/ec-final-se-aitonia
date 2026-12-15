@@ -1,19 +1,48 @@
+/* Рамка-«иллюминатор» вокруг реального фото рыбки */
 .fish {
+  position: relative;
   display: block;
-  object-fit: contain;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  background: #0b1636;
+  box-shadow:
+    0 16px 36px rgba(47, 107, 216, 0.35),
+    0 0 0 6px color-mix(in srgb, var(--aqua) 30%, transparent),
+    0 0 28px rgba(255, 138, 31, 0.28),
+    inset 0 0 18px rgba(0, 0, 0, 0.35);
   pointer-events: none;
-  filter: drop-shadow(0 14px 18px rgba(255, 138, 31, 0.35));
   animation: swim 6s ease-in-out infinite;
 }
+.fish img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.35); }
+/* стеклянный блик */
+.fish::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 38%);
+  mix-blend-mode: screen;
+}
+[data-theme='dark'] .fish {
+  border-color: rgba(143, 184, 255, 0.55);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.55),
+    0 0 0 6px color-mix(in srgb, var(--aqua) 22%, transparent),
+    0 0 36px rgba(255, 160, 58, 0.35),
+    inset 0 0 18px rgba(0, 0, 0, 0.4);
+}
+
+.fish--bubble { border-radius: 50%; aspect-ratio: 1; }
+.fish--pill { border-radius: 999px; aspect-ratio: 16 / 9; }
+.fish--card { border-radius: var(--radius-card); aspect-ratio: 4 / 3; }
+
 .fish--sm { width: 84px; }
-.fish--md { width: 160px; }
-.fish--lg { width: min(420px, 78vw); }
-.fish--flip { transform: scaleX(-1); }
-[data-theme='dark'] .fish { filter: drop-shadow(0 0 22px rgba(255, 160, 58, 0.45)); }
+.fish--md { width: 170px; }
+.fish--lg { width: min(380px, 78vw); }
 
 @keyframes swim {
-  0%, 100% { translate: 0 0; rotate: -1.5deg; }
-  50% { translate: 0 -7px; rotate: 1.5deg; }
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -8px; }
 }
 
 .not-found { text-align: center; padding: 56px 24px; position: relative; overflow: hidden; }

@@ -2,18 +2,21 @@ import { useState } from 'react'
 import './FishAccent.css'
 
 // Реальное фото золотой рыбки — единственный тёплый (оранжевый) акцент на сайте.
-// Файл: public/brand/goldfish.webp (см. docs/BRANDBOOK.md, раздел 6).
+// Фото: Aman Mahapatra / Unsplash (Unsplash License). Файл: public/brand/goldfish.jpg.
+// Кадр оформлен как «иллюминатор» со стеклянной рамкой в духе Y2K.
 // Если файла нет, компонент ничего не рисует, и вёрстка не ломается.
-export default function FishAccent({ className = '', size = 'md', flip = false }) {
+export default function FishAccent({ className = '', size = 'md', shape = 'bubble', focus = '68% 28%' }) {
   const [failed, setFailed] = useState(false)
   if (failed) return null
   return (
-    <img
-      className={`fish fish--${size} ${flip ? 'fish--flip' : ''} ${className}`}
-      src={`${import.meta.env.BASE_URL}brand/goldfish.webp`}
-      alt=""
-      loading="lazy"
-      onError={() => setFailed(true)}
-    />
+    <span className={`fish fish--${size} fish--${shape} ${className}`} aria-hidden="true">
+      <img
+        src={`${import.meta.env.BASE_URL}brand/goldfish.jpg`}
+        alt=""
+        loading="lazy"
+        style={{ objectPosition: focus }}
+        onError={() => setFailed(true)}
+      />
+    </span>
   )
 }
