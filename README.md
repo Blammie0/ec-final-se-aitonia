@@ -1,7 +1,7 @@
 ﻿# Software Engineering · Engineering College
 
 **Тема:** сайт направления «Программная инженерия» (Software Engineering) колледжа Engineering College, Бишкек.
-**Сайт:** TODO: вставить ссылку после деплоя на Vercel/Netlify
+**Сайт:** https://blammie0.github.io/ec-final-se-aitonia/
 **Репозиторий:** https://github.com/Blammie0/ec-final-se-aitonia
 
 Для кого: абитуриенты и их родители. Сайт отвечает на вопросы «чему здесь учат», «кем можно стать» и «как поступить».
@@ -68,5 +68,6 @@ npm run dev
 - Фото золотой рыбки: Aman Mahapatra, [Unsplash](https://unsplash.com/photos/two-common-goldfish-san9R1lRbd8) (Unsplash License).
 - Иконки: [Lucide](https://lucide.dev/).
 - Логотип E|C: Engineering College (college.edu.kg).
+
 
 
