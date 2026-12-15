@@ -1,11 +1,11 @@
-# Software Engineering · Engineering College
+﻿# Software Engineering · Engineering College
 
 **Тема:** сайт направления «Программная инженерия» (Software Engineering) колледжа Engineering College, Бишкек.
 **Сайт:** TODO: вставить ссылку после деплоя на Vercel/Netlify
 **Репозиторий:** https://github.com/Blammie0/ec-final-se-aitonia
 
 Для кого: абитуриенты и их родители. Сайт отвечает на вопросы «чему здесь учат», «кем можно стать» и «как поступить».
-Стиль: Y2K / frutiger aero, светлая и тёмная тема, реальное фото золотой рыбки как тёплый акцент.
+Стиль: скевоморфизм и frutiger aero начала 2000-х, цельный корпус сайта, тёмная (чёрная) и светлая темы, голубые и зелёные акценты. Реальное фото золотой рыбки спрятано в углу экрана как пасхалка.
 
 ## Команда
 
@@ -30,7 +30,7 @@
 ## Технологии
 
 React 19, Vite, React Router, Lucide Icons, обычный CSS с дизайн-токенами (CSS-переменные).
-Шрифты: Exo 2, Manrope, JetBrains Mono.
+Шрифты: Trebuchet MS, Tahoma, Lucida Console (системные).
 
 ## Как запустить
 
@@ -59,12 +59,14 @@ npm run dev
 
 ## Скриншоты
 
-| Компьютер (светлая тема) | Телефон (меню) | Форма (тёмная тема) |
+| Компьютер (тёмная тема) | Компьютер (светлая тема) | Телефон |
 |---|---|---|
-| ![desktop](docs/screenshots/desktop-light.jpg) | ![mobile](docs/screenshots/mobile-menu.jpg) | ![form](docs/screenshots/form-dark.jpg) |
+| ![dark](docs/screenshots/desktop-dark.jpg) | ![light](docs/screenshots/desktop-light.jpg) | ![mobile](docs/screenshots/mobile.jpg) |
 
 ## Источники изображений
 
 - Фото золотой рыбки: Aman Mahapatra, [Unsplash](https://unsplash.com/photos/two-common-goldfish-san9R1lRbd8) (Unsplash License).
 - Иконки: [Lucide](https://lucide.dev/).
 - Логотип E|C: Engineering College (college.edu.kg).
+
+
