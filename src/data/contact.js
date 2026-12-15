@@ -11,8 +11,8 @@ export const contact = {
   instagramHandle: '@engineering.college.la',
   // TODO: заменить на реальные данные (email приёмной комиссии)
   email: 'admission@college.edu.kg',
-  mapEmbed:
-    'https://www.openstreetmap.org/export/embed.html?bbox=74.6000%2C42.8650%2C74.6350%2C42.8850&layer=mapnik&marker=42.8750%2C74.6180',
-  mapLink: 'https://www.openstreetmap.org/?mlat=42.875&mlon=74.618#map=16/42.875/74.618',
+  // Карта ищет адрес по тексту, поэтому координаты не нужны
+  mapEmbed: 'https://www.google.com/maps?q=%D0%A1%D1%83%D1%85%D1%8D-%D0%91%D0%B0%D1%82%D0%BE%D1%80%D0%B0+23+%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA&output=embed',
+  mapLink: 'https://www.google.com/maps/search/?api=1&query=%D0%A1%D1%83%D1%85%D1%8D-%D0%91%D0%B0%D1%82%D0%BE%D1%80%D0%B0+23+%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA',
   deadline: { ru: '15 июля', en: 'July 15' },
 }
