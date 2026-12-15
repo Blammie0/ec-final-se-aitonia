@@ -8,6 +8,11 @@ import Curriculum from './pages/Curriculum.jsx'
 import Technologies from './pages/Technologies.jsx'
 import Teachers from './pages/Teachers.jsx'
 import Career from './pages/Career.jsx'
+import Projects from './pages/Projects.jsx'
+import News from './pages/News.jsx'
+import NewsItem from './pages/NewsItem.jsx'
+import Contacts from './pages/Contacts.jsx'
+import Quiz from './pages/Quiz.jsx'
 import NotFound from './pages/NotFound.jsx'
 
 export default function App() {
@@ -23,6 +28,11 @@ export default function App() {
               <Route path="technologies" element={<Technologies />} />
               <Route path="teachers" element={<Teachers />} />
               <Route path="career" element={<Career />} />
+              <Route path="projects" element={<Projects />} />
+              <Route path="news" element={<News />} />
+              <Route path="news/:id" element={<NewsItem />} />
+              <Route path="contacts" element={<Contacts />} />
+              <Route path="quiz" element={<Quiz />} />
               <Route path="*" element={<NotFound />} />
             </Route>
           </Routes>
