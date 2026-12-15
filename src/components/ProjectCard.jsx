@@ -14,11 +14,13 @@ export default function ProjectCard({ project }) {
         <span className="chip chip--aqua">{t(`projects.cats.${project.category}`)}</span>
         <h3>{l(project.title)}</h3>
         <p>{l(project.text)}</p>
-        <div className="project__tech">
-          {project.tech.map((x) => (
-            <span key={x} className="chip">{x}</span>
-          ))}
-        </div>
+        {project.tech.length > 0 && (
+          <div className="project__tech">
+            {project.tech.map((x) => (
+              <span key={x} className="chip">{x}</span>
+            ))}
+          </div>
+        )}
       </div>
     </article>
   )

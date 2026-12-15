@@ -138,10 +138,10 @@
   projects: {
     eyebrow: 'Portfolio',
     title: 'Student projects',
-    lead: 'Work that students make in class and in clubs.',
-    cats: { all: 'All', web: 'Web', backend: 'Back-end', ai: 'AI', tools: 'Tools' },
-    sample: 'Sample',
-    note: 'Placeholders: real student projects will be added later.',
+    lead: 'Teams and projects of student life: Enactus, DevClub, hackathons and internships.',
+    cats: { all: 'All', enactus: 'Enactus', devclub: 'DevClub', hackathons: 'Hackathons', internships: 'Internships' },
+    sample: 'Placeholder',
+    note: 'Enactus projects are real. Cards marked "Placeholder" will be replaced with real ones.',
     empty: 'Nothing in this category yet',
   },
   news: {

@@ -1,25 +1,34 @@
-// Проекты студентов.
-// TODO: заменить на реальные данные — ниже учебные примеры-заглушки (sample: true).
-// Чтобы показать реальный проект: sample: false, добавь image (public/projects/…) и link.
-export const projectCategories = ['web', 'backend', 'ai', 'tools']
+// Проекты студентов. Разделы взяты со страницы «Студенческая жизнь» college.edu.kg:
+// Enactus, DevClub, Хакатоны, Стажировки.
+// Реальные проекты (sample: false) — только команды Enactus, их назвал заказчик.
+// Остальное — заглушки (sample: true).
+// TODO: заменить на реальные данные — добавить проекты DevClub, хакатонов и стажировок,
+// для каждого можно указать image (файл в public/projects/) и link.
+export const projectCategories = ['enactus', 'devclub', 'hackathons', 'internships']
 
 export const projects = [
-  { id: 1, category: 'web', icon: 'Globe', sample: true, tech: ['React', 'CSS'], link: null, image: null,
-    title: { ru: 'Сайт кофейни', en: 'Coffee shop website' },
-    text: { ru: 'Адаптивный сайт с меню и формой заказа.', en: 'A responsive site with a menu and an order form.' } },
-  { id: 2, category: 'backend', icon: 'Server', sample: true, tech: ['Java', 'SQL'], link: null, image: null,
-    title: { ru: 'API библиотеки', en: 'Library API' },
-    text: { ru: 'Сервис учёта книг и читателей на Java.', en: 'A Java service to track books and readers.' } },
-  { id: 3, category: 'ai', icon: 'Sparkles', sample: true, tech: ['AI Tools', 'JavaScript'], link: null, image: null,
-    title: { ru: 'Помощник по расписанию', en: 'Schedule assistant' },
-    text: { ru: 'Чат-помощник, который отвечает на вопросы о парах.', en: 'A chat assistant that answers questions about classes.' } },
-  { id: 4, category: 'tools', icon: 'Terminal', sample: true, tech: ['Linux', 'Bash'], link: null, image: null,
-    title: { ru: 'Скрипт резервного копирования', en: 'Backup script' },
-    text: { ru: 'Автоматические копии файлов по расписанию.', en: 'Automatic scheduled file backups.' } },
-  { id: 5, category: 'web', icon: 'LayoutDashboard', sample: true, tech: ['React', 'Router'], link: null, image: null,
-    title: { ru: 'Портал мероприятий', en: 'Events portal' },
-    text: { ru: 'Афиша событий с фильтрами по категориям.', en: 'An events listing with category filters.' } },
-  { id: 6, category: 'tools', icon: 'Network', sample: true, tech: ['TCP/IP', 'Python'], link: null, image: null,
-    title: { ru: 'Сканер локальной сети', en: 'Local network scanner' },
-    text: { ru: 'Показывает устройства и открытые порты в сети.', en: 'Shows devices and open ports on a network.' } },
+  // ===== Enactus (реальные проекты) =====
+  { id: 1, category: 'enactus', icon: 'Car', sample: false, tech: [], link: null, image: null,
+    title: { ru: 'EasyGo', en: 'EasyGo' },
+    text: { ru: 'Сервис карпулинга.', en: 'A carpooling service.' } },
+  { id: 2, category: 'enactus', icon: 'Leaf', sample: false, tech: [], link: null, image: null,
+    title: { ru: 'EcoBrew', en: 'EcoBrew' },
+    text: { ru: 'Удобрения из кофейных отходов.', en: 'Fertilizer made from coffee waste.' } },
+  { id: 3, category: 'enactus', icon: 'Utensils', sample: false, tech: [], link: null, image: null,
+    title: { ru: 'Sakta', en: 'Sakta' },
+    text: { ru: 'Вкусная еда без лишних потерь.', en: 'Tasty food without unnecessary waste.' } },
+  { id: 4, category: 'enactus', icon: 'BellRing', sample: false, tech: [], link: null, image: null,
+    title: { ru: 'KEEPO', en: 'KEEPO' },
+    text: { ru: 'Система мгновенного оповещения о выходе ребёнка из безопасной зоны.', en: 'An instant alert system for when a child leaves a safe zone.' } },
+
+  // ===== Заглушки =====
+  { id: 5, category: 'devclub', icon: 'Code2', sample: true, tech: [], link: null, image: null,
+    title: { ru: 'Проект DevClub', en: 'DevClub project' },
+    text: { ru: 'Здесь появится описание реального проекта.', en: 'A real project description will appear here.' } },
+  { id: 6, category: 'hackathons', icon: 'Zap', sample: true, tech: [], link: null, image: null,
+    title: { ru: 'Проект хакатона', en: 'Hackathon project' },
+    text: { ru: 'Здесь появится описание реального проекта.', en: 'A real project description will appear here.' } },
+  { id: 7, category: 'internships', icon: 'Briefcase', sample: true, tech: [], link: null, image: null,
+    title: { ru: 'Стажировка у партнёра', en: 'Partner internship' },
+    text: { ru: 'Здесь появится описание реального проекта.', en: 'A real project description will appear here.' } },
 ]
