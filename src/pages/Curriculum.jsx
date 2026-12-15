@@ -1,4 +1,4 @@
-import PageHead from '../components/PageHead.jsx'
+﻿import PageHead from '../components/PageHead.jsx'
 import Roadmap from '../components/Roadmap.jsx'
 import SectionHead from '../components/SectionHead.jsx'
 import { courses } from '../data/curriculum.js'
@@ -34,7 +34,7 @@ export default function Curriculum() {
                     <th scope="row">{l(c.title)}</th>
                     <td>
                       {c.subjects.map((s) => (
-                        <span key={s.id} className={`chip ${s.placeholder ? 'chip--gold' : 'chip--aqua'}`}>{l(s.name)}</span>
+                        <span key={s.id} className={`chip ${s.placeholder ? 'chip--note' : 'chip--aqua'}`}>{l(s.name)}</span>
                       ))}
                     </td>
                   </tr>
@@ -47,3 +47,4 @@ export default function Curriculum() {
     </>
   )
 }
+

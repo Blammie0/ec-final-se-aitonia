@@ -1,9 +1,8 @@
-import { CheckCircle2 } from 'lucide-react'
+﻿import { CheckCircle2 } from 'lucide-react'
 import PageHead from '../components/PageHead.jsx'
 import Card from '../components/Card.jsx'
 import SectionHead from '../components/SectionHead.jsx'
 import Button from '../components/Button.jsx'
-import FishAccent from '../components/FishAccent.jsx'
 import { useLang } from '../i18n/index.jsx'
 import { usePageTitle } from '../usePageTitle.js'
 
@@ -22,7 +21,7 @@ export default function About() {
         <div className="container grid grid--4">
           {facts.map((i) => (
             <div className="stat glass" key={i}>
-              <b className="grad-text" style={{ fontSize: '1.4rem' }}>{t(`about.facts.${i}.1`)}</b>
+              <b style={{ fontSize: '1.3rem' }}>{t(`about.facts.${i}.1`)}</b>
               <span>{t(`about.facts.${i}.0`)}</span>
             </div>
           ))}
@@ -46,7 +45,7 @@ export default function About() {
       </section>
 
       <section className="section">
-        <div className="container split">
+        <div className="container">
           <div>
             <SectionHead eyebrow={t('about.skillsEyebrow')} title={t('about.skillsTitle')} />
             <ul className="checklist">
@@ -56,11 +55,10 @@ export default function About() {
             </ul>
             <p className="todo-note">{t('about.todo')}</p>
           </div>
-          <div style={{ display: 'grid', placeItems: 'center' }}>
-            <FishAccent size="lg" shape="card" focus="75% 25%" />
-          </div>
+          
         </div>
       </section>
     </>
   )
 }
+

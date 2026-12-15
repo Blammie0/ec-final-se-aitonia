@@ -1,7 +1,6 @@
-import { useState } from 'react'
+﻿import { useState } from 'react'
 import PageHead from '../components/PageHead.jsx'
 import Button from '../components/Button.jsx'
-import FishAccent from '../components/FishAccent.jsx'
 import { quiz, quizResults } from '../data/quiz.js'
 import { useLang } from '../i18n/index.jsx'
 import { usePageTitle } from '../usePageTitle.js'
@@ -30,7 +29,6 @@ export default function Quiz() {
           <div className="quiz glass">
             {step === -1 && (
               <div className="quiz__center">
-                <FishAccent size="md" />
                 <Button variant="cta" onClick={() => setStep(0)}>{t('quiz.start')}</Button>
               </div>
             )}
@@ -57,7 +55,7 @@ export default function Quiz() {
             {done && (
               <div className="quiz__center" role="status">
                 <span className="chip chip--mint">{t('quiz.score', { score, max: MAX })}</span>
-                <h2 className="grad-text">{l(result.title)}</h2>
+                <h2>{l(result.title)}</h2>
                 <p className="lead">{l(result.text)}</p>
                 <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', justifyContent: 'center' }}>
                   <Button to="/contacts#apply" variant="cta">{t('quiz.apply')}</Button>
@@ -71,3 +69,4 @@ export default function Quiz() {
     </>
   )
 }
+

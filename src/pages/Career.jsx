@@ -1,10 +1,9 @@
-import PageHead from '../components/PageHead.jsx'
+﻿import PageHead from '../components/PageHead.jsx'
 import Card from '../components/Card.jsx'
 import SectionHead from '../components/SectionHead.jsx'
 import PartnersGrid from '../components/PartnersGrid.jsx'
 import TechIcon from '../components/TechIcon.jsx'
 import Button from '../components/Button.jsx'
-import FishAccent from '../components/FishAccent.jsx'
 import { roles } from '../data/technologies.js'
 import { useLang } from '../i18n/index.jsx'
 import { usePageTitle } from '../usePageTitle.js'
@@ -61,10 +60,10 @@ export default function Career() {
               <p className="lead">{t('career.becomeText')}</p>
               <Button to="/contacts" variant="cta">{t('career.becomeCta')}</Button>
             </div>
-            <FishAccent size="md" focus="20% 80%" />
           </div>
         </div>
       </section>
     </>
   )
 }
+
