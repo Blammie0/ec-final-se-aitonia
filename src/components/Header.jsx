@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react'
-import { NavLink, useLocation } from 'react-router-dom'
+import { useState } from 'react'
+import { NavLink } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 import Logo from './Logo.jsx'
 import Button from './Button.jsx'
@@ -21,10 +21,7 @@ const links = [
 export default function Header() {
   const { t } = useLang()
   const [open, setOpen] = useState(false) // useState: мобильное меню
-  const { pathname } = useLocation()
-
-  // закрываем бургер при переходе на другую страницу
-  useEffect(() => setOpen(false), [pathname])
+  const close = () => setOpen(false) // закрываем бургер при выборе пункта
 
   return (
     <header className="header">
@@ -32,7 +29,7 @@ export default function Header() {
         <Logo />
         <nav className={`nav${open ? ' open' : ''}`} id="main-nav" aria-label="main">
           {links.map(([to, key]) => (
-            <NavLink key={to} to={to} className={({ isActive }) => (isActive ? 'active' : undefined)}>
+            <NavLink key={to} to={to} onClick={close} className={({ isActive }) => (isActive ? 'active' : undefined)}>
               {t(key)}
             </NavLink>
           ))}
