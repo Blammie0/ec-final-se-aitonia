@@ -1,4 +1,4 @@
-export default {
+﻿export default {
   brand: { name: 'Engineering College', dir: 'Software Engineering' },
   nav: {
     home: 'Home',
@@ -15,7 +15,7 @@ export default {
     menu: 'Menu',
     skip: 'Skip to content',
   },
-  tools: { themeLight: 'Light theme', themeDark: 'Dark theme', lang: 'Switch language' },
+  tools: { themeLight: 'Light theme', themeDark: 'Dark theme', lang: 'Switch language', soundOn: 'Sound: on', soundOff: 'Sound: off' },
   common: {
     more: 'Learn more',
     all: 'All',
@@ -31,7 +31,7 @@ export default {
     address: 'Bishkek, Sukhe-Bator St. 23',
     whatsapp: 'This number is on WhatsApp',
     site: 'College website',
-    rights: '© 2026 Engineering College · student project',
+    rights: '© 2026 Engineering College',
   },
   home: {
     eyebrow: 'Engineering College · Bishkek',
@@ -204,3 +204,4 @@ export default {
     back: 'Back to home',
   },
 }
+

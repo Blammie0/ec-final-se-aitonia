@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+﻿import { Link } from 'react-router-dom'
 import { ArrowRight, BookOpenCheck, Handshake, Languages, Phone, MessageCircle, Users } from 'lucide-react'
 import Button from '../components/Button.jsx'
 import Card from '../components/Card.jsx'
@@ -40,9 +40,8 @@ export default function Home() {
           <aside className="profile glass" aria-label={t('about.factsTitle')}>
             <div className="profile__head">
               <span className="profile__frame" aria-hidden="true">
-                <svg viewBox="0 0 64 40" fill="none">
-                  <g fill="currentColor"><rect x="0" y="9" width="24" height="6" /><rect x="0" y="25" width="24" height="6" /></g>
-                  <path d="M62 6H38v28h24" stroke="currentColor" strokeWidth="6" />
+                <svg viewBox="0 0 53 32">
+                  <path d="M0 26.097h23.556v5.903H0zM0 12.931h23.556v5.95H0zM0 0h23.556v5.81H0zM29.678 0H53v5.81H35.66v20.287H53V32H29.678z" fill="currentColor" />
                 </svg>
               </span>
               <ul className="profile__info">
@@ -126,3 +125,4 @@ export default function Home() {
     </>
   )
 }
+

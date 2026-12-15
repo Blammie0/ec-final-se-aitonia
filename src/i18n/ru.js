@@ -1,4 +1,4 @@
-export default {
+﻿export default {
   brand: { name: 'Engineering College', dir: 'Software Engineering' },
   nav: {
     home: 'Главная',
@@ -15,7 +15,7 @@ export default {
     menu: 'Меню',
     skip: 'К содержимому',
   },
-  tools: { themeLight: 'Светлая тема', themeDark: 'Тёмная тема', lang: 'Сменить язык' },
+  tools: { themeLight: 'Светлая тема', themeDark: 'Тёмная тема', lang: 'Сменить язык', soundOn: 'Звук: вкл', soundOff: 'Звук: выкл' },
   common: {
     more: 'Подробнее',
     all: 'Все',
@@ -31,7 +31,7 @@ export default {
     address: 'Бишкек, Сухэ-Батора 23',
     whatsapp: 'Этот номер есть в WhatsApp',
     site: 'Сайт колледжа',
-    rights: '© 2026 Engineering College · учебный проект',
+    rights: '© 2026 Engineering College',
   },
   home: {
     eyebrow: 'Engineering College · Бишкек',
@@ -204,3 +204,4 @@ export default {
     back: 'На главную',
   },
 }
+
