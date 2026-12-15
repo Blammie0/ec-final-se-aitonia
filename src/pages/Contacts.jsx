@@ -1,4 +1,4 @@
-import { Instagram, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
+import { AtSign, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
 import PageHead from '../components/PageHead.jsx'
 import ContactForm from '../components/ContactForm.jsx'
 import Button from '../components/Button.jsx'
@@ -28,7 +28,7 @@ export default function Contacts() {
                 </div>
               </li>
               <li><Mail size={20} /><div><small>{t('contacts.emailLabel')}</small><a href={`mailto:${contact.email}`}>{contact.email}</a></div></li>
-              <li><Instagram size={20} /><div><small>{t('contacts.instaLabel')}</small><a href={contact.instagram} target="_blank" rel="noopener noreferrer">{contact.instagramHandle}</a></div></li>
+              <li><AtSign size={20} /><div><small>{t('contacts.instaLabel')}</small><a href={contact.instagram} target="_blank" rel="noopener noreferrer">{contact.instagramHandle}</a></div></li>
             </ul>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
               <Button href={contact.whatsappHref} variant="primary" size="sm"><MessageCircle size={16} /> WhatsApp</Button>
