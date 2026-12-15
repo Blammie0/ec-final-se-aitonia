@@ -1,4 +1,4 @@
-/* Общие стили внутренних страниц: всё в духе корпуса нулевых, без плавающих карточек */
+﻿/* Общие стили внутренних страниц: всё в духе корпуса нулевых, без плавающих карточек */
 .section-head { margin-bottom: 24px; }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
 .stat { padding: 18px; text-align: center; }
@@ -58,8 +58,8 @@
   border-radius: 20px;
   overflow: hidden;
   color: var(--text-2);
-  background: var(--well);
-  box-shadow: var(--well-shadow), 0 0 0 4px var(--plate), 0 0 0 5px var(--edge);
+  background: var(--well-deep);
+  box-shadow: var(--well-shadow);
 }
 .teacher__photo img { width: 100%; height: 100%; object-fit: cover; }
 
@@ -182,3 +182,4 @@
   .form__row { grid-template-columns: 1fr; }
   .article__body, .quiz, .contacts__info, .contacts__form { padding: 22px 16px; }
 }
+

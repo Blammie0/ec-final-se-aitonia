@@ -1,4 +1,4 @@
-/* Дизайн-токены: скевоморфизм / frutiger aero начала 2000-х. См. docs/BRANDBOOK.md */
+﻿/* Дизайн-токены: скевоморфизм / frutiger aero начала 2000-х. См. docs/BRANDBOOK.md */
 :root {
   /* шрифты нулевых: системные, с кириллицей */
   --font-head: 'Trebuchet MS', 'Lucida Grande', Verdana, Tahoma, sans-serif;
@@ -15,9 +15,10 @@
 :root,
 [data-theme='dark'] {
   --page-bg: #000000;
-  --panel: #0d0e10;
+  --panel: #141517;
   --plate: #17191c;
-  --well: #070809;
+  --well: #08090a;
+  --well-deep: #000000;
   --edge: #2a2d32;
   --text: #f4f6f7;
   --text-2: #9ca6ad;
@@ -53,6 +54,7 @@
   --panel: #eef7fc;
   --plate: #ffffff;
   --well: #d4e8f3;
+  --well-deep: #bcd7e6;
   --edge: #a9cfe4;
   --text: #0e2e43;
   --text-2: #496b80;
@@ -79,3 +81,4 @@
   --ok-bg: rgba(26, 166, 92, 0.12);
   color-scheme: light;
 }
+

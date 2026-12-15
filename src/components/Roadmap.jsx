@@ -29,7 +29,7 @@ export default function Roadmap() {
         ))}
       </div>
 
-      <div className="roadmap__panel glass" id="roadmap-panel" role="tabpanel" aria-labelledby={`tab-${active}`}>
+      <div className="roadmap__panel" id="roadmap-panel" role="tabpanel" aria-labelledby={`tab-${active}`}>
         <h3>{l(course.title)}</h3>
         <p className="lead">{l(course.goal)}</p>
         <ul className="roadmap__list">
@@ -45,4 +45,5 @@ export default function Roadmap() {
     </div>
   )
 }
+
 
